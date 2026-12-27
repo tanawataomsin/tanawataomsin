@@ -1,19 +1,17 @@
-# Hi, I'm Thanawat
+# Thanawat Chairujjaroon
 
-Software developer based in Bangkok. I build web applications with Golang, React, Laravel, and PHP.
+Software developer · Bangkok
 
-## What I work with
+![Golang](https://img.shields.io/badge/Golang-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
 
-- Golang
-- React
-- PHP / Laravel
-- REST APIs
-- MySQL
+## About
 
-## Selected work
+I build web applications with Golang, React, and Laravel.
 
-Most of my recent work is in private repositories. I can walk through architecture, features, and my role in those projects during an interview.
+## Tech
 
-## Contact
-
-- GitHub: [@tanawataomsin](https://github.com/tanawataomsin)
+<p>
+  <img src="https://skillicons.dev/icons?i=go,react,laravel,php,js,mysql,git" />
+</p>
