@@ -1,12 +1,13 @@
 # Hi, I'm Thanawat
 
-Software developer based in Bangkok. I build web applications, with a focus on Laravel and PHP.
+Software developer based in Bangkok. I build web applications with Golang, React, Laravel, and PHP.
 
 ## What I work with
 
+- Golang
+- React
 - PHP / Laravel
 - REST APIs
-- Role and permission systems
 - MySQL
 
 ## Selected work
