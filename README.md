@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Thanawat
 
-<!--
-**tanawataomsin/tanawataomsin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software developer based in Bangkok. I build web applications, with a focus on Laravel and PHP.
 
-Here are some ideas to get you started:
+## What I work with
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- PHP / Laravel
+- REST APIs
+- Role and permission systems
+- MySQL
+
+## Selected work
+
+Most of my recent work is in private repositories. I can walk through architecture, features, and my role in those projects during an interview.
+
+## Contact
+
+- GitHub: [@tanawataomsin](https://github.com/tanawataomsin)
